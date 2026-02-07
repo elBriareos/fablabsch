@@ -23,7 +23,7 @@
     "eslint": "^9.36.0",
     "fs-extra": "^11.3.2",
     "globby": "^15.0.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.1.1",
     "sharp": "^0.34.4",
     "vite": "^7.1.8",
     "vite-plugin-vuetify": "^2.1.2",
